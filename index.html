@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mindate uygulaması gizlilik politikası">
+  <title>Mindate Gizlilik Politikası</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090911; --surface:#17151e; --pink:#f05e91; --cyan:#75d5d0; --text:#fff9fc; --muted:#c9c3cf; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:linear-gradient(135deg,#171729 0%,var(--bg) 48%,#210d1d 100%); color:var(--text); line-height:1.65; }
+    main { width:min(820px,calc(100% - 32px)); margin:48px auto; padding:clamp(24px,5vw,52px); background:rgba(23,21,30,.92); border:1px solid rgba(117,213,208,.18); border-radius:28px; box-shadow:0 24px 80px rgba(0,0,0,.35); }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,3.2rem); letter-spacing:-.04em; color:var(--pink); }
+    h2 { margin-top:34px; font-size:1.25rem; color:var(--cyan); }
+    p,li { color:var(--muted); }
+    strong { color:var(--text); }
+    .date { margin-top:0; color:#ffe7a8; }
+    a { color:var(--cyan); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Mindate Gizlilik Politikası</h1>
+  <p class="date">Son güncelleme: 11 Aralık 2026</p>
+
+  <h2>1. Veri Sorumlusu ve İletişim</h2>
+  <p>Mindate uygulaması, <strong>Hüseyin Üzüm</strong> tarafından sunulmaktadır. Gizlilik ve veri silme talepleriniz için <a href="mailto:huseyinuzum91@gmail.com">huseyinuzum91@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
+
+  <h2>2. İşlenen Bilgiler</h2>
+  <p>Mindate, iki partner arasında mesafe ve son güncel konumu gösterebilmek için yalnızca şu bilgileri işler:</p>
+  <ul>
+    <li><strong>Görünen ad:</strong> İlk kurulumda girdiğiniz ad (yalnızca eşleştiğiniz partnerinize gösterilir).</li>
+    <li><strong>Eşleşme belirteçleri:</strong> Tek kullanımlık davet kodu ve iki cihazı eşleştiren üye anahtarı.</li>
+    <li><strong>Manuel konum bilgisi:</strong> Yalnızca yenileme düğmesine dokunduğunuzda alınan yaklaşık veya hassas enlem/boylam bilgisi ve güncelleme zamanı.</li>
+    <li><strong>Cihaz tercihleri:</strong> Widget görünümü ve söz rotasyonu gibi tercihler (yalnızca cihazınızda saklanır).</li>
+  </ul>
+
+  <h2>3. Konum Kullanımı ve Enerji Politikası</h2>
+  <p>Konum verisi yalnızca siz uygulamadaki <strong>“Konumumu Güncelle”</strong> düğmesine veya ana ekran widget’ındaki yenileme simgesine dokunduğunuzda tek seferlik olarak alınır.</p>
+  <p>Mindate arka planda sürekli konum takibi yapmaz, <code>ACCESS_BACKGROUND_LOCATION</code> izni istemez ve konum geçmişi tutmaz. Yaklaşık konum izniyle de çalışabilir.</p>
+
+  <h2>4. Veri Aktarımı, Saklama ve Üçüncü Taraf Hizmetler</h2>
+  <ul>
+    <li><strong>Eşleşme ve konum aktarımı:</strong> Eşleşen iki cihazın son gönüllü konumunu birbirine iletmek için şifreli HTTPS üzerinden Mindate aktarım servisi (Cloudflare Workers KV) kullanılır. Sunucuda yalnızca son konum saklanır; geçmiş tutulmaz ve aktif olmayan eşleşme kayıtları en fazla 30 gün içinde otomatik silinir.</li>
+    <li><strong>Mini harita:</strong> Uygulama içindeki mini harita görünümü için OpenStreetMap karo sunucularından harita görselleri yüklenir.</li>
+    <li><strong>Cihaz konum sağlayıcısı:</strong> Konum tespiti Google Play Services Location üzerinden gerçekleştirilir.</li>
+    <li><strong>Reklam ve takip yok:</strong> Mindate içinde reklam ağı, analitik takip SDK’sı veya kullanıcı verisi satışı bulunmaz.</li>
+  </ul>
+
+  <h2>5. Verilerin Silinmesi</h2>
+  <p>Uygulamadaki <strong>Eşleşme &gt; Eşleşmeyi Kaldır</strong> seçeneğini kullandığınızda sunucudaki eşleşme ve konum kayıtları kalıcı olarak silinir. Android sistem ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak cihazınızdaki tüm yerel verileri silebilirsiniz. Ek silme talepleri için <a href="mailto:huseyinuzum91@gmail.com">huseyinuzum91@gmail.com</a> adresine yazabilirsiniz.</p>
+
+  <h2>6. Çocukların Gizliliği</h2>
+  <p>Mindate 13 yaş altındaki çocuklara yönelik tasarlanmamıştır ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+  <h2>7. Politika Değişiklikleri</h2>
+  <p>Bu gizlilik politikası uygulama özellikleri veya yasal gereksinimler değiştiğinde güncellenebilir. Güncel sürümün tarihi sayfanın başında yer alır.</p>
+</main>
+</body>
+</html>
